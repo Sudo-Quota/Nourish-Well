@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Calculators: practical nutrition education, meal ideas, recipes, and learning tools from NourishWell.">
+    <title>Calculators | NourishWell</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">NourishWell</a>
+        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="nutrition-basics.html">Basics</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="calculators.html">Calculators</a></li>
+            <li class="nav-item"><a class="nav-link" href="meal-plans.html">Meal Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="myths.html">Myths</a></li>
+            <li class="nav-item"><a class="nav-link" href="poster.html">Poster</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-5">
+      <h1>Nutrition calculators</h1>
+      <p>Explore simple estimates for learning purposes. These tools cannot diagnose a health condition or replace individualized advice.</p>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <form id="bmiForm" class="card p-3">
+            <h2 class="h4">Adult BMI estimate</h2>
+            <p class="small">BMI categories on this page are intended for adults only. This estimate is not suitable for people under 18.</p>
+            <label for="bmiH" class="form-label">Height (cm)</label>
+            <input id="bmiH" class="form-control mb-2" type="number" min="100" max="250" required>
+            <label for="bmiW" class="form-label">Weight (kg)</label>
+            <input id="bmiW" class="form-control mb-3" type="number" min="20" max="300" required>
+            <button class="btn btn-success">Calculate BMI</button>
+            <p id="bmiOut" class="result mt-3" aria-live="polite">Your result shows here.</p>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <form id="calForm" class="card p-3">
+            <h2 class="h4">Adult daily energy estimate</h2>
+            <p class="small">This equation is designed for adults and provides a rough estimate, not a personal nutrition target.</p>
+            <label for="age" class="form-label">Age</label>
+            <input id="age" class="form-control mb-2" type="number" min="18" max="100" required>
+            <label for="sex" class="form-label">Sex</label>
+            <select id="sex" class="form-select mb-2">
+              <option value="m">Male</option>
+              <option value="f">Female</option>
+            </select>
+            <label for="calH" class="form-label">Height (cm)</label>
+            <input id="calH" class="form-control mb-2" type="number" min="120" max="230" required>
+            <label for="calW" class="form-label">Weight (kg)</label>
+            <input id="calW" class="form-control mb-2" type="number" min="30" max="300" required>
+            <label for="act" class="form-label">Activity</label>
+            <select id="act" class="form-select mb-3">
+              <option value="1.2">Little exercise</option>
+              <option value="1.375">Light (1-3 days/week)</option>
+              <option value="1.55">Moderate (3-5 days/week)</option>
+              <option value="1.725">Very active</option>
+            </select>
+            <button class="btn btn-success">Calculate calories</button>
+            <p id="calOut" class="result mt-3" aria-live="polite">Your estimate will appear here. Results are approximate and vary with age, growth, health, and activity.</p>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="container text-center">NourishWell © 2026 · Educational use only, not medical advice.</div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Contact: practical nutrition education, meal ideas, recipes, and learning tools from NourishWell.">
+    <title>Contact | NourishWell</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">NourishWell</a>
+        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="nutrition-basics.html">Basics</a></li>
+            <li class="nav-item"><a class="nav-link" href="calculators.html">Calculators</a></li>
+            <li class="nav-item"><a class="nav-link" href="meal-plans.html">Meal Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="myths.html">Myths</a></li>
+            <li class="nav-item"><a class="nav-link" href="poster.html">Poster</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-5">
+      <h1>Contact us</h1>
+      <form class="card p-3" onsubmit="event.preventDefault();this.reset();document.getElementById(&#x27;ok&#x27;).textContent=&#x27;Thanks! This is a demonstration form, so no message was sent.&#x27;">
+        <label for="nm" class="form-label">Name</label>
+        <input id="nm" class="form-control mb-2" required>
+        <label for="em" class="form-label">Email</label>
+        <input id="em" type="email" class="form-control mb-2" required>
+        <label for="ms" class="form-label">Message</label>
+        <textarea id="ms" class="form-control mb-3" rows="4" required></textarea>
+        <button class="btn btn-success">Send message</button>
+        <p id="ok" class="mt-2" aria-live="polite"></p>
+      </form>
+    </main>
+    <footer>
+      <div class="container text-center">NourishWell © 2026 · Educational use only, not medical advice.</div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
